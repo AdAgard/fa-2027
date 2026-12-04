@@ -103,10 +103,13 @@
       })]);
       etat.textContent = 'Copié. Collez-le dans Gmail.';
     } catch (e) {
-      // Repli : sélectionner le mail pour un Cmd+C manuel
+      // Repli : sélectionner le mail et copier la sélection
       const r = document.createRange(); r.selectNodeContents(mail);
       const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
-      etat.textContent = 'Mail sélectionné : faites Cmd+C (ou Ctrl+C).';
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e2) {}
+      if (ok) { s.removeAllRanges(); etat.textContent = 'Copié. Collez-le dans Gmail.'; }
+      else { etat.textContent = 'Mail sélectionné : faites Cmd+C (ou Ctrl+C).'; }
     }
   });
 </script>
