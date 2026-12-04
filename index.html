@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mail du faire-part</title>
+<style>
+  :root { --sauge:#56725c; --sauge-fonce:#3f5845; --creme:#f7f3ea; --texte:#33413a; --fond:#efebe3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--texte); font-family:Georgia,'Times New Roman',serif; }
+  .outil { max-width:640px; margin:0 auto; padding:28px 16px 8px; }
+  .outil h1 { font-weight:normal; font-size:24px; margin:0 0 6px; color:var(--sauge-fonce); }
+  .outil p { margin:0 0 14px; line-height:1.55; font-size:15px; }
+  .outil ol { margin:0 0 18px; padding-left:20px; line-height:1.6; font-size:15px; }
+  .copier { font:inherit; font-size:16px; letter-spacing:.5px; color:#fff; background:var(--sauge); border:0; border-radius:999px; padding:13px 28px; cursor:pointer; }
+  .copier:hover { background:var(--sauge-fonce); }
+  .copier:focus-visible { outline:3px solid #b9c9bc; outline-offset:2px; }
+  .etat { margin-left:12px; font-size:14px; color:var(--sauge-fonce); }
+  .cadre { max-width:640px; margin:18px auto 48px; background:#fff; border-radius:14px; padding:28px 0; box-shadow:0 1px 3px rgba(40,50,40,.08), 0 8px 30px rgba(40,50,40,.08); }
+  .legende { max-width:640px; margin:0 auto; padding:0 16px; font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#5d6b60; }
+</style>
+</head>
+<body>
+
+<div class="outil">
+  <h1>Le mail du faire-part</h1>
+  <p>Pour l'envoyer depuis Gmail :</p>
+  <ol>
+    <li>Cliquez sur <strong>Copier le mail</strong>.</li>
+    <li>Dans Gmail, ouvrez un <strong>Nouveau message</strong>, cliquez dans le corps et collez (<strong>Cmd+V</strong>, ou Ctrl+V sur PC).</li>
+    <li>Remplacez <strong>[date]</strong>, ajoutez l'objet, et envoyez-vous le mail en test avant de l'envoyer aux invités, en Cci.</li>
+  </ol>
+  <button class="copier" id="copier" type="button">Copier le mail</button><span class="etat" id="etat" role="status"></span>
+</div>
+
+<p class="legende">Aperçu</p>
+<div class="cadre">
+<!-- DEBUT DU MAIL -->
+<div id="mail">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td align="center">
+<table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%;font-family:Georgia,'Times New Roman',serif;color:#33413a;">
+  <tr><td style="padding:0 20px 22px 20px;font-size:17px;line-height:1.6;">
+    Chère famille, chers amis,<br><br>
+    Nous avons une grande nouvelle à vous annoncer… Elle se cache dans cette enveloppe&nbsp;!
+  </td></tr>
+
+  <tr><td align="center" style="padding:0 10px 8px 10px;">
+    <a href="https://www.popcarte.com/carte-virtuelle/ckNHdWJwWHdsSDRDcDA0SWxSYlgwdz09" style="text-decoration:none;"><img src="https://adagard.github.io/fa-2027/enveloppe.gif" width="540" alt="Ouvrir le faire-part de Fleur et Arthur" style="display:block;width:100%;max-width:540px;height:auto;border:0;border-radius:14px;"></a>
+  </td></tr>
+  <tr><td align="center" style="padding:0 20px 28px 20px;font-size:13px;line-height:1.5;color:#5d6b60;font-style:italic;">
+    Cliquez sur l'enveloppe pour l'ouvrir
+  </td></tr>
+
+  <tr><td align="center" style="padding:0 20px 4px 20px;font-size:19px;line-height:1.5;color:#3f5845;">
+    Serez-vous des nôtres le samedi 18&nbsp;septembre&nbsp;2027&nbsp;?
+  </td></tr>
+  <tr><td align="center" style="padding:0 20px 18px 20px;font-size:15px;line-height:1.5;color:#4f5d52;">
+    Merci de nous répondre avant le [date], un clic suffit&nbsp;:
+  </td></tr>
+
+  <tr><td align="center" style="padding:0 20px 30px 20px;">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+      <tr>
+        <td align="center" bgcolor="#56725c" style="background:#56725c;border-radius:24px;">
+          <a href="LIEN_PRESENT" style="display:inline-block;padding:13px 36px;font-family:Georgia,'Times New Roman',serif;font-size:16px;color:#ffffff;text-decoration:none;letter-spacing:1px;">Présent</a>
+        </td>
+        <td width="16" style="font-size:0;line-height:0;">&nbsp;</td>
+        <td align="center" bgcolor="#f7f3ea" style="background:#f7f3ea;border:1px solid #56725c;border-radius:24px;">
+          <a href="LIEN_ABSENT" style="display:inline-block;padding:12px 36px;font-family:Georgia,'Times New Roman',serif;font-size:16px;color:#3f5845;text-decoration:none;letter-spacing:1px;">Absent</a>
+        </td>
+      </tr>
+    </table>
+  </td></tr>
+
+  <tr><td style="padding:0 20px 22px 20px;font-size:17px;line-height:1.6;">
+    Nous avons hâte de célébrer ce jour avec vous.<br>
+    <span style="font-style:italic;color:#3f5845;font-size:19px;">Fleur &amp; Arthur</span>
+  </td></tr>
+
+  <tr><td style="padding:0 20px;font-size:12px;line-height:1.5;color:#6b766d;">
+    L'enveloppe ne s'affiche pas&nbsp;? <a href="https://www.popcarte.com/carte-virtuelle/ckNHdWJwWHdsSDRDcDA0SWxSYlgwdz09" style="color:#3f5845;">Ouvrir le faire-part</a>
+  </td></tr>
+</table>
+</td></tr>
+</table>
+</div>
+<!-- FIN DU MAIL -->
+</div>
+
+<script>
+  const bouton = document.getElementById('copier');
+  const etat = document.getElementById('etat');
+  bouton.addEventListener('click', async () => {
+    const mail = document.getElementById('mail');
+    const html = mail.innerHTML;
+    const texte = mail.innerText;
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([texte], { type: 'text/plain' })
+      })]);
+      etat.textContent = 'Copié. Collez-le dans Gmail.';
+    } catch (e) {
+      // Repli : sélectionner le mail pour un Cmd+C manuel
+      const r = document.createRange(); r.selectNodeContents(mail);
+      const s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      etat.textContent = 'Mail sélectionné : faites Cmd+C (ou Ctrl+C).';
+    }
+  });
+</script>
+</body>
+</html>
